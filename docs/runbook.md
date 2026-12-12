@@ -35,3 +35,6 @@ This checklist captures the minimum steps to run the API and web client in a har
 - Unit tests: `npm run test`
 - Coverage: `npm run test:coverage`
 - Recommended CI steps: `npm install`, `npm run check`, `npm run build`, `npm run test`
+## Private TLS material
+
+Keep the TLS private key outside Git and supply it through deployment secrets or a local ignored file. The server starts without HTTPS when the certificate pair is absent; use a CA-signed certificate in production.
